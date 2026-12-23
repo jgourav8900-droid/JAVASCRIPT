@@ -1,0 +1,17 @@
+div{
+  display: flex;
+  gap:10px;
+}
+button{
+  border-radius: 50px;
+  border-top: solid black;
+  background-color: darkgreen;
+  color: black;
+  cursor: pointer;
+  display: flex;
+  transition: all 2s ease-in 1s;
+}
+button:hover{
+shape-outside: margin-box;
+transform: scale(1.1);
+}

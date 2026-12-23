@@ -1,0 +1,105 @@
+<html>
+  <head><title>
+ROCK PAPER SCISSOR
+  </title>
+  <link rel="stylesheet" href="style.css"></head>
+
+  <body>
+    <header>
+      <h1><center>
+        WELCOME IN ROCK PAPER SCISSOR GAME !!!
+      </center></h1>
+    </header>
+    <div>
+      <button onclick="
+      const  randomNumber = Math.random();
+      let computerMove = '';
+
+      if (randomNumber >= 0 && randomNumber < 1/3) {
+        computerMove = 'rock';
+      } else if (randomNumber >= 1/3 && randomNumber < 2/3) {
+        computerMove = 'paper';
+      } else if (randomNumber >= 2/3 && randomNumber < 1) {
+        computerMove = 'scissor';
+      }
+
+      let result = '';
+
+      if (computerMove === 'rock') {
+        result = 'Tie.';
+      } else if (computerMove === 'paper') {
+        result = 'You lose.';
+      } else if (computerMove === 'scissor') {
+        result = 'You win.';
+      }
+
+      console.log(`You picked rock. Computer picked ${computerMove}. ${result}`);
+      alert(`You chose rock. Computer chose: ${computerMove}. Result: ${result}`);
+
+    ">
+        
+        ROCK
+        </button>
+        
+        <button onclick="
+       const randomNumberr = Math.random();
+       let computerMovee = '';
+
+      if (randomNumberr >= 0 && randomNumberr < 1/3) {
+        computerMovee = 'rock';
+      } else if (randomNumberr >= 1/3 && randomNumberr < 2/3) {
+        computerMovee = 'paper';
+      } else if (randomNumberr >= 2/3 && randomNumberr < 1) {
+        computerMovee = 'scissor';
+      }
+
+    let    resultt = '';
+
+      if (computerMovee === 'rock') {
+        resultt = 'you win.';
+      } else if (computerMovee === 'paper') {
+        resultt = 'tie.';
+      } else if (computerMovee === 'scissor') {
+        resultt = 'You lose .';
+      }
+
+      console.log(`You picked paper. Computer picked ${computerMovee}. ${resultt}`);
+      alert(`You choose paper. Computer chose: ${computerMovee}. Result: ${resultt}`);
+
+    ">
+        PAPER
+      </button>
+      <button onclick="
+     const  randomNumberrr = Math.random();
+       let computerMoveee = '';
+
+      if (randomNumberrr >= 0 && randomNumberrr < 1/3) {
+        computerMoveee = 'rock';
+      } else if (randomNumberrr >= 1/3 && randomNumberrr < 2/3) {
+        computerMoveee = 'paper';
+      } else if (randomNumberrr >= 2/3 && randomNumberrr < 1) {
+        computerMoveee = 'scissor';
+      }
+
+      let resulttt = '';
+
+      if (computerMoveee === 'rock') {
+        resulttt = 'you lose.';
+      } else if (computerMoveee === 'paper') {
+        resulttt = 'You win.';
+      } else if (computerMoveee === 'scissor') {
+        resulttt = 'tie.';
+      }
+
+      console.log(`You picked scissor. Computer picked ${computerMoveee}. ${resulttt}`);
+      alert(`You choose scissor. Computer chose: ${computerMoveee}. Result: ${resulttt}`);
+
+    ">
+        SCISSOR
+      </button>
+    </div>
+<script>
+
+</script>
+  </body>
+</html>

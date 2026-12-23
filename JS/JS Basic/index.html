@@ -1,0 +1,31 @@
+<html>
+  <head>
+    <title>
+      CARD QUANTITy
+    </title>
+  </head>
+  <link rel="stylesheet" href="style.css">
+  <body>
+    <div>
+
+    <button onclick=" cartquantity+=1;
+      console.log(`cart quantiy: ${cartquantity}`)">
+      ADD TO THE CART
+    </button>
+    <button onclick=" cartquantity+=2;
+      console.log(`cart quantiy: ${cartquantity}`)">+2</button>
+    <button onclick=" cartquantity+=3;
+      console.log(`cart quantiy: ${cartquantity}`)">+3</button>
+    <button onclick=" cartquantity=0;
+    console.log('cart is reset');
+    console.log(`cart quantiy: ${0}`)">RESET </button>
+    <button onclick=" cartquantity;
+      console.log(`cart quantiy: ${cartquantity}`)">
+      SHOW QUANTITY
+    </button>
+    </div>
+    <script>
+let cartquantity = 0;
+  </script>
+  </body>
+</html>

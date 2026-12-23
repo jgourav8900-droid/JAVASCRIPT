@@ -1,0 +1,21 @@
+body{
+  background-color: cornflowerblue;
+  box-sizing: border-box;
+}
+div{
+  display:flex;
+  gap:25px;
+  justify-content: space-between;
+}
+button{
+border-radius: 100px;
+height: 100px;
+width:100px;
+background-color: black;
+color:whitesmoke;
+border-color: dimgray;
+cursor: pointer;
+text-align: center;
+align-items: center;
+
+}
